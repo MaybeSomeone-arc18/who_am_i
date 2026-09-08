@@ -1,30 +1,37 @@
 import projectsData from "../content/projects.json";
 import writingData from "../content/writing.json";
 import timelineData from "../content/timeline.json";
+import creativeData from "../content/creative.json";
 
 export interface ContentItem {
   id: string;
   title: string;
-  type: string;
-  category: string;
+  type: string; // "Project", "Milestone", "Event", "Photography", "Article" etc
+  category: string; // "Build", "Journey", "Creative", "Writing"
   date: string | null;
-  status: string;
-  shortDescription: string;
+  status?: string;
+  shortDescription?: string;
   description: string;
-  tags: string[];
-  source: string;
-  externalUrl: string | null;
-  media: Record<string, unknown>[];
-  featured: boolean;
-  depth: number;
-  relatedItems: string[];
+  tags?: string[];
+  source?: string;
+  externalUrl?: string | null;
+  media?: Record<string, unknown>[];
+  featured?: boolean;
+  depth?: number;
+  relatedItems?: string[];
+  
+  // creative specific
+  format?: string;
+  tool?: string;
+  tools?: string[];
 }
 
 export function getAllContent(): ContentItem[] {
   const allContent = [
     ...(projectsData as ContentItem[]),
     ...(writingData as ContentItem[]),
-    ...(timelineData as ContentItem[])
+    ...(timelineData as ContentItem[]),
+    ...(creativeData as ContentItem[])
   ];
   
   // Sort by date (descending), putting items without dates at the end

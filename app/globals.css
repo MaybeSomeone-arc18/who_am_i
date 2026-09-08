@@ -421,10 +421,6 @@ a:hover {
     flex: 1;
   }
   
-  .write-divider {
-    width: 1px;
-    background-color: var(--color-bg-ink);
-  }
 }
 
 .write-item {
@@ -604,9 +600,6 @@ a:hover {
   }
   
   /* Hide the vertical divider on mobile */
-  .write-divider {
-    display: none !important;
-  }
 }
 
 /* Film-strip improvements */

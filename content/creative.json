@@ -4,6 +4,7 @@
     "title": "Dear, Virtual Friends (Storyboard)",
     "type": "Design",
     "category": "Creative",
+    "date": "2025-11",
     "format": "landscape",
     "tool": "Excalidraw",
     "description": "Brainstorming and spatial reasoning layout."
@@ -13,6 +14,7 @@
     "title": "Apple Developer Academy Portfolio",
     "type": "Presentation",
     "category": "Creative",
+    "date": "2026-02",
     "format": "landscape",
     "tool": "PowerPoint / Canva",
     "description": "Visual presentation deck."
@@ -22,6 +24,7 @@
     "title": "Random Walks (Observation)",
     "type": "Photography",
     "category": "Creative",
+    "date": "2025-08",
     "format": "portrait",
     "tool": "Camera / RAW",
     "description": "Capturing moments before the hard pivot."
@@ -31,6 +34,7 @@
     "title": "Cinematic Video Generation",
     "type": "Video",
     "category": "Creative",
+    "date": "2025-10",
     "format": "landscape",
     "tool": "Premiere / After Effects",
     "description": "Experimenting with pacing and sound design."
@@ -40,6 +44,7 @@
     "title": "My Stop Motion Movie (2)",
     "type": "Video",
     "category": "Creative",
+    "date": "2024-12",
     "format": "landscape",
     "tool": "Video Editor",
     "description": "Combining random clips into a timeline."
@@ -49,6 +54,7 @@
     "title": "GDG Hackathon Final Presentation",
     "type": "Presentation",
     "category": "Creative",
+    "date": "2026-04",
     "format": "landscape",
     "tool": "PDF",
     "description": "Pitch deck for the hackathon."

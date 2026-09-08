@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# A Living Archive
+
+This is not a conventional developer portfolio; it is a living record of becoming. It documents the cycles of exploring, building, creating, and restarting.
+
+## Architectural Philosophy
+
+The site is built on the core principle of **Density Management**:
+> **MAIN SCROLL = CURATED. ARCHIVE = COMPLETE.**
+
+The main temporal scroll is highly compressed, optimized to be completely scannable in under 90 seconds. It surfaces only the highest-signal events (1-2 canon milestones per year) and highly curated signals of writing and engineering. All deep, exhaustive historical data is preserved and accessible via interactive "Deep Drawers" and Gateway overlays.
+
+### Sections
+1. **ARRIVE**: The monumental introduction.
+2. **WHO**: Editorial context.
+3. **JOURNEY**: The highly curated temporal thread tracking major milestones by year.
+4. **PROCESS**: The SVG blueprint of how work moves from idea to iteration.
+5. **SELECTED SIGNALS**: A curated grid of recent writings and technical builds.
+6. **EVERYTHING**: The gateway to the exhaustive data table.
+7. **CONNECT**: Feedback form.
+
+## Tech Stack
+- **Framework:** Next.js (App Router)
+- **Styling:** Vanilla CSS (Zero Tailwind/Bootstrap to ensure total control over typographic scale and whitespace)
+- **Data Layer:** Local JSON schema (`/content/*.json`) parsed and grouped by custom utilities.
 
 ## Getting Started
 
-First, run the development server:
+First, install dependencies:
+```bash
+npm install
+```
 
+Run the development server:
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Data Source
+The portfolio's data (`content/projects.json`, `content/timeline.json`, etc.) was scraped and verified from actual GitHub repositories, Medium articles, DEV.to posts, and LinkedIn history. It does not invent narratives—it simply acts as an objective logbook of the work.
