@@ -34,17 +34,7 @@ export default function Home() {
       </section>
 
       {/* 04 PROCESS */}
-      <section id="process" className="scene container hairline-top" style={{ paddingTop: "var(--space-lg)" }}>
-        <div className="grid-12" style={{ marginBottom: "var(--space-lg)" }}>
-          <div style={{ gridColumn: "3 / 11" }}>
-            <h2 className="font-serif monumental-text" style={{ fontSize: "clamp(3rem, 6vw, 5rem)" }}>
-              The Process
-            </h2>
-            <p className="body-text" style={{ color: "var(--color-bg-graphite)", maxWidth: "600px", marginTop: "var(--space-sm)" }}>
-              I have a process, but the process is still human and exploratory. This is the loop of how ideas become actual things.
-            </p>
-          </div>
-        </div>
+      <section id="process" className="scene" style={{ padding: 0, position: "relative" }}>
         <WorkflowDiagram />
       </section>
 
