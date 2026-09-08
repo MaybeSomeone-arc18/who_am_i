@@ -1,9 +1,111 @@
-<!-- BEGIN:nextjs-agent-rules -->
+# Portfolio Rules
 
-# This is NOT the Next.js you know
+This is a living archive of Sanskar Kharya.
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+The site is not a conventional developer portfolio.
 
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+Priorities, in order:
 
-<!-- END:nextjs-agent-rules -->
+1. clarity
+2. speed
+3. identity
+4. discoverability
+5. depth
+6. visual sophistication
+7. novelty
+
+Never sacrifice 1–5 for 6–7.
+
+## Content
+
+Never invent:
+- roles
+- companies
+- metrics
+- achievements
+- dates
+- project capabilities
+- quotes
+- testimonials
+
+Distinguish verified facts from inference.
+
+## UX
+
+One major idea per viewport.
+
+Native scrolling.
+
+No scroll hijacking.
+
+Never leave the visitor unsure where they are.
+
+Interactive elements must look interactive.
+
+Deep content must preserve return position.
+
+## Motion
+
+Motion communicates:
+- hierarchy
+- continuity
+- depth
+- change
+
+Motion must not exist only because it looks cool.
+
+Prefer:
+transform
+opacity
+SVG
+CSS
+
+Use WebGL sparingly.
+
+Respect reduced motion.
+
+## Copy
+
+Write like Sanskar.
+
+Use:
+- simple words
+- short sentences
+- direct language
+- human tone
+
+Avoid:
+- corporate language
+- generic AI wording
+- startup clichés
+- exaggerated claims
+
+## Architecture
+
+Content must be separated from presentation.
+
+New content must be addable without rewriting components.
+
+Everything should support future automation.
+
+## Performance
+
+The portfolio should feel extremely fast.
+
+Lazy load heavy media.
+
+Don't keep offscreen expensive effects alive.
+
+Avoid unnecessary dependencies.
+
+Test production builds before considering work finished.
+
+MINIMAL ≠ SMALL
+
+The portfolio should use few visual ideas with strong scale and hierarchy.
+
+Never make typography, imagery, diagrams, or primary content unnecessarily small merely to achieve minimalism.
+
+Use whitespace intentionally, but never allow whitespace to become dead space.
+
+The design should feel spacious, not vacant.
