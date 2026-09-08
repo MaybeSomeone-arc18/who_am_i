@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cw-storyboard",
+    "title": "Dear, Virtual Friends (Storyboard)",
+    "type": "Design",
+    "category": "Creative",
+    "format": "landscape",
+    "tool": "Excalidraw",
+    "description": "Brainstorming and spatial reasoning layout."
+  },
+  {
+    "id": "cw-presentation",
+    "title": "Apple Developer Academy Portfolio",
+    "type": "Presentation",
+    "category": "Creative",
+    "format": "landscape",
+    "tool": "PowerPoint / Canva",
+    "description": "Visual presentation deck."
+  },
+  {
+    "id": "cw-photo-1",
+    "title": "Random Walks (Observation)",
+    "type": "Photography",
+    "category": "Creative",
+    "format": "portrait",
+    "tool": "Camera / RAW",
+    "description": "Capturing moments before the hard pivot."
+  },
+  {
+    "id": "cw-video-gen",
+    "title": "Cinematic Video Generation",
+    "type": "Video",
+    "category": "Creative",
+    "format": "landscape",
+    "tool": "Premiere / After Effects",
+    "description": "Experimenting with pacing and sound design."
+  },
+  {
+    "id": "cw-stop-motion",
+    "title": "My Stop Motion Movie (2)",
+    "type": "Video",
+    "category": "Creative",
+    "format": "landscape",
+    "tool": "Video Editor",
+    "description": "Combining random clips into a timeline."
+  },
+  {
+    "id": "cw-gdg-deck",
+    "title": "GDG Hackathon Final Presentation",
+    "type": "Presentation",
+    "category": "Creative",
+    "format": "landscape",
+    "tool": "PDF",
+    "description": "Pitch deck for the hackathon."
+  }
+]
